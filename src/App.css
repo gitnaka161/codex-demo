@@ -1,0 +1,78 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #f1f5f9;
+}
+
+.hud {
+  width: min(92vw, 420px);
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  color: #d2f4ff;
+  flex-wrap: wrap;
+}
+
+.hud p {
+  margin: 0;
+}
+
+.board {
+  width: min(92vw, 420px);
+  aspect-ratio: 1 / 1;
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  grid-template-rows: repeat(20, 1fr);
+  border: 2px solid #5eead4;
+  background: #0f172a;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+.board.game-over {
+  filter: grayscale(0.2) brightness(0.75);
+}
+
+.cell {
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.cell.snake {
+  background: #22c55e;
+}
+
+.cell.head {
+  background: #16a34a;
+}
+
+.cell.food {
+  background: #f97316;
+  border-radius: 4px;
+}
+
+.overlay {
+  text-align: center;
+  color: #fee2e2;
+}
+
+.overlay p {
+  margin: 0.25rem 0;
+}
+
+.mobile-hint {
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.mobile-hint p {
+  margin: 0;
+}

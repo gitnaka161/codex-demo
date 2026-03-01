@@ -1,0 +1,26 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(160deg, #020617 0%, #0f172a 60%, #1e293b 100%);
+  color: #f8fafc;
+}
+
+#root {
+  width: 100%;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
